@@ -7,6 +7,11 @@ The [WE BUILD](https://www.webuildconsortium.eu/) WP4 PID EBWOID group uses this
 - [List of PID and EBWOID issuers including endpoint](List%20of%20issuers.md)
 - [Guidance for PID and EBWOID issuers](Guidance%20PID%20EBWOID%20Issuance.md)
 
+**Testing**
+- [Testdata](https://portal.webuildconsortium.eu/group/pid-ebwoid-provider/files?mid=11176)
+
+
+
 ## Contributing
 
 To contribute, please contact the work package leads for write access to the repository. The group (co-)lead and task (co-)owners merge pull requests into the mainline after review.
