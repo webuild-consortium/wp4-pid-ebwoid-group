@@ -22,10 +22,10 @@ Country-specific issuers — issuing PID representing a particular Member State/
 ### Generic PID test issuers
 The following issuers can issue PID test credentials for multiple countries and are intended for interoperability and testing within WE BUILD.
 
-| Organisation | Endpoint                                               | Wallet provider                                                                | ITB conformance | Trust list registered |
-|--------------|--------------------------------------------------------|--------------------------------------------------------------------------------|-----------------|------------|
-| eGov         | https://wallet.dev.egov.md/rp-tester/credential-claims | evo                                                                            |                 |            |
-| Docaposte    | not publicly accessible yet                            | [Docaposte](https://webuild-consortium.github.io/wp4-qtsp-group/?id=docaposte) |                 |            |
+| Organisation | Endpoint                                                | Wallet provider                                                                | ITB conformance | Trust list registered |
+|--------------|---------------------------------------------------------|--------------------------------------------------------------------------------|-----------------|------------|
+| eGov         | https://wallet.staging.egov.md/sandbox/credential-offer | evo                                                                            |                 |            |
+| Docaposte    | not publicly accessible yet                             | [Docaposte](https://webuild-consortium.github.io/wp4-qtsp-group/?id=docaposte) |                 |            |
 
 ## EBWOID issuers
 Country-specific issuers — issuing EBWOID representing a particular Member State/jurisdiction.
@@ -47,8 +47,8 @@ Country-specific issuers — issuing EBWOID representing a particular Member Sta
 ### Generic EBWOID test issuers
 The following issuers can issue EBWOID test credentials for multiple countries and are intended for interoperability and testing within WE BUILD.
 
-| Organisation | Endpoint                                               | Wallet provider                                                                | ITB conformance | Trust list registered |
-|--------------|--------------------------------------------------------|--------------------------------------------------------------------------------|-----------------|-----------------------|
-| eGov         | https://wallet.dev.egov.md/rp-tester/credential-claims | evo                                                                            |                 |                       |
-| Docaposte    | not publicly accessible yet                            | [Docaposte](https://webuild-consortium.github.io/wp4-qtsp-group/?id=docaposte) |                 |                       |
+| Organisation | Endpoint                                                | Wallet provider                                                                | ITB conformance | Trust list registered |
+|--------------|---------------------------------------------------------|--------------------------------------------------------------------------------|-----------------|-----------------------|
+| eGov         | https://wallet.staging.egov.md/sandbox/credential-offer | evo                                                                            |                 |                       |
+| Docaposte    | not publicly accessible yet                             | [Docaposte](https://webuild-consortium.github.io/wp4-qtsp-group/?id=docaposte) |                 |                       |
 
