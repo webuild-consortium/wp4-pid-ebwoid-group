@@ -40,7 +40,7 @@ Country-specific issuers — issuing EBWOID representing a particular Member Sta
 | France      | Infogreffe (Authentic source)</br> Docapost (Technical issuer) | not publicly accessible yet                             | [Docaposte](https://webuild-consortium.github.io/wp4-qtsp-group/?id=docaposte) |                 | ✅                    |
 | Moldova     | eGov                                                           | https://wallet.staging.egov.md/sandbox/credential-offer | evo                                                                            |                 | Ongoing               |
 | Finland     | Vero(test)                                                     | https://vero-wb-prh-web.minisuomi.net                   | [Credenco](https://webuild-consortium.github.io/wp4-wallets-group/?id=161)     |                 |                       |
-| Spain       | Centro Tecnologico del Notariado                               | https://vero-wb-prh-web.minisuomi.net                   | [Procivis](https://webuild-consortium.github.io/wp4-wallets-group/?id=183)     |                 |                       |
+| Spain       | Centro Tecnologico del Notariado                               | https://webuild.ctnotariado.com/webuild/login                   | [Procivis](https://webuild-consortium.github.io/wp4-wallets-group/?id=183)     |                 |                       |
 
 
 
