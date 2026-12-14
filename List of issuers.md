@@ -22,10 +22,11 @@ Country-specific issuers — issuing PID representing a particular Member State/
 The following issuers can issue PID test credentials for multiple countries and are intended for interoperability and testing within WE BUILD.
 
 | Organisation | Endpoint                                                | Wallet provider                                                                |  Trust list registered |
-|--------------|---------------------------------------------------------|--------------------------------------------------------------------------------|-----------------------------|
-| eGov         | https://wallet.staging.egov.md/sandbox/credential-offer | evo                                                                            |                            |
-| Docaposte    | not publicly accessible yet                             | [Docaposte](https://webuild-consortium.github.io/wp4-qtsp-group/?id=docaposte) |                            |
-| Registro     | not publicly accessible yet                             | ongoing  |                 |            |
+|--------------|---------------------------------------------------------|--------------------------------------------------------------------------------|------------------------|
+| eGov         | https://wallet.staging.egov.md/sandbox/credential-offer | evo                                                                            |                        |
+| Docaposte    | not publicly accessible yet                             | [Docaposte](https://webuild-consortium.github.io/wp4-qtsp-group/?id=docaposte) |                        |
+| Registro     | not publicly accessible yet                             | ongoing                                                                        |                        |              
+| iGrant.io    | https://webuild-pid-issuer.igrant.io/                   | [iGrant.io](https://webuild-consortium.github.io/wp4-wallets-group/?id=52)     |                        |        
 
 ## EBWOID issuers
 Country-specific issuers — issuing EBWOID representing a particular Member State/jurisdiction.
