@@ -15,6 +15,7 @@ Country-specific issuers — issuing PID representing a particular Member State/
 | Czechia     | Aricoma                                                        | https://lsps.demo.eudiw.cz/pid-issuer                   | [RI EUDIW](https://webuild-consortium.github.io/wp4-wallets-group/?id=4)       | ✅                   |
 | Finland     | Vero (test)                                                    | https://vero-wb-vrk-web-stag.minisuomi.net              | [Credenco](https://webuild-consortium.github.io/wp4-wallets-group/?id=161)     | ✅                   |
 | Spain       | Centro Tecnologico del Notariado                               | https://webuild.ctnotariado.com/webuild/login           | [Procivis](https://webuild-consortium.github.io/wp4-wallets-group/?id=183)     | ✅                   |
+| Italy       | InfoCamere                               | TBC           | TBC      | ✅                   |
 
 ### Generic PID test issuers
 The following issuers can issue PID test credentials for multiple countries and are intended for interoperability and testing within WE BUILD.
@@ -23,7 +24,7 @@ The following issuers can issue PID test credentials for multiple countries and 
 
 | Organisation | Endpoint                                                | Wallet provider                                                                |  Trust list registered |
 |--------------|---------------------------------------------------------|--------------------------------------------------------------------------------|------------------------|
-| eGov         | https://wallet.staging.egov.md/sandbox/credential-offer | evo                                                                            |                        |
+| eGov         | https://wallet.staging.egov.md/sandbox/credential-offer | evo                                                                            | ✅                       |
 | Docaposte    | not publicly accessible yet                             | [Docaposte](https://webuild-consortium.github.io/wp4-qtsp-group/?id=docaposte) |                        |
 | Registro     | not publicly accessible yet                             | ongoing                                                                        |                        |              
 | iGrant.io    | https://webuild-pid-issuer.igrant.io/                   | [iGrant.io](https://wallets.webuildconsortium.eu/?id=52&category=ebw)          | ✅ WE BUILD Consortium |
@@ -39,10 +40,10 @@ Country-specific issuers — issuing EBWOID representing a particular Member Sta
 | Netherlands | KvK (test)                                                     | https://kvk.webuildconsortium.eu/issuers/kvk            | [NL Wallet by KVK](https://wallet-connect.eu/?mode=personal&lang=en)           | ✅                    |
 | Germany     | Bundesanzeiger                                                 | https://eida-issuer.spherity.dev/attested-issuance      | [Spherity](https://webuild-consortium.github.io/wp4-wallets-group/?id=75)      | ✅                    |
 | France      | Infogreffe                                                     | https://infogreffe-ebwoid-issuer.ows.igrant.io/         | [iGrant.io](https://wallets.webuildconsortium.eu/?id=52&category=ebw)          | ✅                    |
-| Moldova     | eGov                                                           | https://wallet.staging.egov.md/sandbox/credential-offer | evo                                                                            | Ongoing               |
+| Moldova     | eGov                                                           | https://wallet.staging.egov.md/sandbox/credential-offer | evo                                                                            | ✅               |
 | Finland     | Vero (test)                                                    | https://vero-wb-prh-web.minisuomi.net                   | [Credenco](https://webuild-consortium.github.io/wp4-wallets-group/?id=161)     | ✅                    |
 | Spain       | Centro Tecnologico del Notariado                               | https://webuild.ctnotariado.com/webuild/login           | [Procivis](https://webuild-consortium.github.io/wp4-wallets-group/?id=183)     | ✅                    |
-
+| Italy       | InfoCamere                               | TBC           | TBC      | ✅                   |
 
 
 ### Generic EBWOID test issuers
