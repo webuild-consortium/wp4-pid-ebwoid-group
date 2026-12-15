@@ -26,7 +26,7 @@ The following issuers can issue PID test credentials for multiple countries and 
 | eGov         | https://wallet.staging.egov.md/sandbox/credential-offer | evo                                                                            |                        |
 | Docaposte    | not publicly accessible yet                             | [Docaposte](https://webuild-consortium.github.io/wp4-qtsp-group/?id=docaposte) |                        |
 | Registro     | not publicly accessible yet                             | ongoing                                                                        |                        |              
-| iGrant.io    | https://webuild-pid-issuer.igrant.io/                   | [iGrant.io](https://webuild-consortium.github.io/wp4-wallets-group/?id=52)     | ✅ <sub>WE BUILD Consortium </sub>|        
+| iGrant.io    | https://webuild-pid-issuer.igrant.io/                   | [iGrant.io](https://wallets.webuildconsortium.eu/?id=52&category=ebw)          | ✅ WE BUILD Consortium |
 
 ## EBWOID issuers
 Country-specific issuers — issuing EBWOID representing a particular Member State/jurisdiction.
@@ -35,10 +35,10 @@ Country-specific issuers — issuing EBWOID representing a particular Member Sta
 | Country     | Organisation                                                   | Endpoint link                                           | Wallet provider                                                                | Trust list registered |
 |-------------|----------------------------------------------------------------|---------------------------------------------------------|--------------------------------------------------------------------------------|-----------------------|
 | Norway      | BRC                                                            | https://brg.apps.tt02.altinn.no/brg/lommebok-v1         | [Credenco](https://webuild-consortium.github.io/wp4-wallets-group/?id=161)     | ✅                    |
-| Sweden      | Bolagsverket                                                   | https://webuild-accept2.bolagsverket.se/protected       | [iGrant.io](https://webuild-consortium.github.io/wp4-wallets-group/?id=52)     | ✅                    |
+| Sweden      | Bolagsverket                                                   | https://webuild-accept2.bolagsverket.se/protected       | [iGrant.io](https://wallets.webuildconsortium.eu/?id=52&category=ebw)          | ✅                    |
 | Netherlands | KvK (test)                                                     | https://kvk.webuildconsortium.eu/issuers/kvk            | [NL Wallet by KVK](https://wallet-connect.eu/?mode=personal&lang=en)           | ✅                    |
 | Germany     | Bundesanzeiger                                                 | https://eida-issuer.spherity.dev/attested-issuance      | [Spherity](https://webuild-consortium.github.io/wp4-wallets-group/?id=75)      | ✅                    |
-| France      | Infogreffe (Authentic source)<br> Docapost (Technical issuer)  | not publicly accessible yet                             | [Docaposte](https://webuild-consortium.github.io/wp4-qtsp-group/?id=docaposte) | ✅                    |
+| France      | Infogreffe                                                     | https://infogreffe-ebwoid-issuer.ows.igrant.io/         | [iGrant.io](https://wallets.webuildconsortium.eu/?id=52&category=ebw)          | ✅                    |
 | Moldova     | eGov                                                           | https://wallet.staging.egov.md/sandbox/credential-offer | evo                                                                            | Ongoing               |
 | Finland     | Vero (test)                                                    | https://vero-wb-prh-web.minisuomi.net                   | [Credenco](https://webuild-consortium.github.io/wp4-wallets-group/?id=161)     | ✅                    |
 | Spain       | Centro Tecnologico del Notariado                               | https://webuild.ctnotariado.com/webuild/login           | [Procivis](https://webuild-consortium.github.io/wp4-wallets-group/?id=183)     | ✅                    |
